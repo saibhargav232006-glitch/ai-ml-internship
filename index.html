@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Recommender</title>
+  <style>
+    body { font-family: Arial; max-width: 600px; margin: 50px auto; padding: 20px; }
+    input { width: 80%; padding: 10px; font-size: 16px; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    #answer { margin-top: 20px; padding: 15px; background: #f0f0f0; border-radius: 8px; }
+    #loading { color: gray; display: none; }
+  </style>
+</head>
+<body>
+  <h2>🎬 Movie Recommender Chatbot</h2>
+  <input id="q" placeholder="Ask for a movie recommendation..." />
+  <button onclick="ask()">Ask</button>
+  <p id="loading">Loading...</p>
+  <div id="answer"></div>
+
+  <script>
+    async function ask() {
+      const q = document.getElementById("q").value;
+      if (!q) return;
+      document.getElementById("loading").style.display = "block";
+      document.getElementById("answer").innerText = "";
+      try {
+        const res = await fetch("http://127.0.0.1:8000/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: q })
+        });
+        const data = await res.json();
+        document.getElementById("answer").innerText = data.answer || data.error;
+      } catch (e) {
+        document.getElementById("answer").innerText = "Error: " + e;
+      }
+      document.getElementById("loading").style.display = "none";
+    }
+  </script>
+</body>
+</html>

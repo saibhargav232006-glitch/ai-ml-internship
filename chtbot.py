@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 import os
 
 load_dotenv()
-client = Groq(api_key=os.getenv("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"))
+os.getenv("GROQ_API_KEY")
 
 SYSTEM = """You are Sai-Bot, a helpful AI assistant
 made by Sai Bhargav during his AI/ML internship at SRM University Ramapuram.

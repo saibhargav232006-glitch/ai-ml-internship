@@ -5,12 +5,22 @@ from groq import Groq
 from dotenv import load_dotenv
 from chromadb.utils import embedding_functions
 import chromadb
-
+import logging
+os.environ["HF_HUB_OFFLINE"] = "1"
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 app = FastAPI()
 
+from fastapi.middleware.cors import CORSMiddleware
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # Load vector DB
 with open("knowledge.txt", "r") as f:
     text = f.read()
@@ -31,6 +41,7 @@ def home():
 @app.post("/ask")
 def ask(q: Query):
     try:
+        logger.info(f"Question received: {q.question}")
         results = collection.query(query_texts=[q.question], n_results=3)
         context = "\n".join(results['documents'][0])
         prompt = f"""Use only the following information to answer.
