@@ -41,6 +41,8 @@ def home():
 @app.post("/ask")
 def ask(q: Query):
     try:
+        if not q.question.strip():
+            return {"answer": "Please ask a question!"}
         logger.info(f"Question received: {q.question}")
         results = collection.query(query_texts=[q.question], n_results=3)
         context = "\n".join(results['documents'][0])
