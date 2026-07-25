@@ -1,7 +1,98 @@
-Inception is a sci-fi thriller directed by Christopher Nolan, starring Leonardo DiCaprio. It is about dream infiltration.
-The Hangover is a comedy movie about three friends who lose the groom during a Las Vegas bachelor party.
-Titanic is a romance drama directed by James Cameron, starring Leonardo DiCaprio and Kate Winslet.
-Interstellar is a sci-fi movie about space travel to save humanity, directed by Christopher Nolan.
-Superbad is a comedy about two high school friends trying to buy alcohol before graduation.The Conjuring is a horror movie about paranormal investigators Ed and Lorraine Warren.
+Inception is a sci-fi thriller directed by Christopher Nolan, starring Leonardo DiCaprio, about entering dreams to steal secrets.
+Titanic is a romance drama directed by James Cameron, starring Leonardo DiCaprio and Kate Winslet, about love on a doomed ship.
+Interstellar is a sci-fi movie about astronauts traveling through a wormhole to save humanity, directed by Christopher Nolan.
+The Dark Knight is a superhero thriller about Batman fighting the Joker, directed by Christopher Nolan.
+Avengers Endgame is a superhero action movie where heroes fight to reverse Thanos's destruction, directed by the Russo brothers.
+The Conjuring is a horror movie about paranormal investigators Ed and Lorraine Warren fighting a demonic presence.
 Get Out is a horror thriller about a Black man who uncovers disturbing secrets at his girlfriend's family estate.
-It is a horror movie about a shapeshifting evil clown named Pennywise who terrorizes children.
+It is a horror movie about a shapeshifting evil clown named Pennywise who terrorizes children in a small town.
+The Hangover is a comedy about three friends who lose the groom during a Las Vegas bachelor party.
+Superbad is a comedy about two high school friends trying to buy alcohol before graduation.
+Forrest Gump is a drama about a slow-witted but kind-hearted man who witnesses major historical events in America.
+The Shawshank Redemption is a drama about a banker wrongly convicted of murder who finds hope in prison.
+Pulp Fiction is a crime thriller by Quentin Tarantino featuring interconnected stories of crime in Los Angeles.
+Fight Club is a psychological thriller about an insomniac who forms an underground fight club with a soap salesman.
+The Matrix is a sci-fi action movie about a hacker who discovers reality is a simulation controlled by machines.
+Joker is a psychological drama about the origin story of Batman's villain, starring Joaquin Phoenix.
+Parasite is a Korean thriller about a poor family who infiltrates a wealthy household, winner of Academy Award for Best Picture.
+Spirited Away is a Japanese animated fantasy about a girl trapped in a spirit world who must work to free herself.
+Your Name is a Japanese romantic fantasy anime about two teenagers who mysteriously swap bodies.
+Demon Slayer the Movie Mugen Train is a Japanese anime action movie following Tanjiro fighting demons on a train.
+My Neighbor Totoro is a Japanese animated family movie about two sisters who befriend magical forest spirits.
+Akira is a Japanese sci-fi anime about a biker gang and psychic powers in a dystopian future Tokyo.
+Princess Mononoke is a Japanese animated fantasy about a prince caught between forest gods and humans destroying nature.
+Howl's Moving Castle is a Japanese animated romance fantasy about a girl cursed to live in an old woman's body.
+Weathering With You is a Japanese anime romance about a boy who meets a girl with the power to control weather.
+A Silent Voice is a Japanese anime drama about a deaf girl and a former bully who tries to make amends.
+Attack on Titan is a Japanese anime series about humanity surviving inside walls to escape giant humanoid creatures.
+Death Note is a Japanese anime series about a student who finds a notebook that kills anyone whose name is written in it.
+Fullmetal Alchemist Brotherhood is a Japanese anime series about two brothers searching for the Philosopher's Stone.
+Naruto is a Japanese anime series about a young ninja who dreams of becoming the strongest ninja in his village.
+One Piece is a Japanese anime series about a pirate crew searching for the ultimate treasure called the One Piece.
+Dragon Ball Z is a Japanese anime series about Goku defending Earth from increasingly powerful alien threats.
+Sword Art Online is a Japanese anime series about players trapped inside a virtual reality video game.
+Tokyo Ghoul is a Japanese anime series about a college student who becomes half-ghoul after a deadly encounter.
+Nezha is a Chinese animated fantasy movie about a demon child destined to defeat a monster threatening his village.
+The Wandering Earth is a Chinese sci-fi movie about humanity trying to push Earth away from an expanding sun.
+Ne Zha 2 is a Chinese animated sequel continuing the story of the young demon god saving the world.
+Wolf Warrior 2 is a Chinese action movie about a Chinese soldier fighting mercenaries in Africa.
+Hero is a Chinese martial arts epic about an assassin who abandons a mission to kill the Emperor of China.
+Crouching Tiger Hidden Dragon is a Chinese martial arts romance about warriors and a stolen magical sword.
+Baahubali The Beginning is a Telugu epic action fantasy about a warrior discovering his royal destiny, directed by SS Rajamouli.
+Baahubali The Conclusion is a Telugu epic revealing the story of Baahubali's betrayal and his son's revenge.
+RRR is a Telugu action drama about two Indian revolutionaries fighting British colonial rule, directed by SS Rajamouli.
+Pushpa The Rise is a Telugu action drama about a man who rises in the red sandalwood smuggling trade, starring Allu Arjun.
+Pushpa 2 The Rule is a Telugu action sequel where Pushpa expands his empire and faces new enemies.
+Arjun Reddy is a Telugu romantic drama about a medical student who self-destructs after a painful breakup.
+Ala Vaikunthapurramuloo is a Telugu family drama about a man who discovers he was switched at birth.
+Magadheera is a Telugu fantasy action movie about reincarnated lovers separated by a curse 400 years ago.
+Eega is a Telugu fantasy revenge film about a man reincarnated as a housefly to take revenge on his killer.
+Jersey is a Telugu sports drama about a failed cricketer who makes a comeback to fulfill his son's wish.
+Vikram Vedha is a Tamil neo-noir thriller about a police officer hunting a dangerous gangster who challenges his morals.
+Master is a Tamil action thriller about an alcoholic professor sent to a juvenile school controlled by a gangster.
+Enthiran is a Tamil sci-fi action movie about a scientist who creates a humanoid robot that falls in love.
+2.0 is a Tamil sci-fi sequel where the robot Chitti fights a giant bird-shaped entity destroying mobile towers.
+Kaithi is a Tamil action thriller about an ex-convict who must transport a police officer to save his life.
+Vikram is a Tamil action movie about a special ops team investigating a series of murders by masked killers.
+Mersal is a Tamil action drama about twin brothers seeking revenge against a corrupt doctor.
+Bigil is a Tamil sports action movie about a gangster who coaches a women's football team.
+96 is a Tamil romantic drama about two former classmates who reunite after years and recall their past love.
+Soorarai Pottru is a Tamil biographical drama inspired by the story of Air Deccan founder G.R. Gopinath.
+3 Idiots is a Hindi comedy drama about three friends navigating the pressures of engineering college in India.
+Dangal is a Hindi sports drama about a former wrestler who trains his daughters to become world-class wrestlers.
+PK is a Hindi sci-fi comedy about an alien stranded on Earth who questions religious beliefs and superstitions.
+Lagaan is a Hindi period sports drama about Indian villagers who challenge British officers to a cricket match.
+Dil Chata Hai is a Hindi coming-of-age comedy drama about three best friends navigating love and life after college.
+Zindagi Na Milegi Dobara is a Hindi road trip drama about three friends on a trip through Spain confronting their fears.
+Queen is a Hindi drama about a woman who goes on her honeymoon alone after her fiance cancels the wedding.
+Andhadhun is a Hindi thriller about a blind pianist who accidentally becomes a witness to a murder.
+Gangs of Wasseypur is a Hindi crime saga about coal mafia wars spanning three generations in Jharkhand.
+Mughal-E-Azam is a Hindi historical epic about the love story between Prince Salim and a courtesan named Anarkali.
+Leo is a Tamil action thriller about a mild-mannered cafe owner whose past catches up with him violently.
+Ponniyin Selvan is a Tamil historical epic about the political intrigues in the Chola dynasty, directed by Mani Ratnam.
+Roja is a Tamil romantic thriller about a woman searching for her kidnapped husband in Kashmir.
+Bombay is a Tamil drama about a Hindu-Muslim couple caught in the 1993 Bombay riots directed by Mani Ratnam.
+Jai Bhim is a Tamil legal drama about a lawyer who fights for justice for a wrongly imprisoned tribal man.
+Pariyerum Perumal is a Tamil drama about a Dalit law student facing caste discrimination in college.
+Asuran is a Tamil action drama about a farmer protecting his family from upper-caste violence in rural India.
+Super Deluxe is a Tamil anthology thriller about four different stories connected by unexpected twists.
+Vada Chennai is a Tamil crime drama about the rise of a carrom champion who gets entangled in gang wars.
+Breaking Bad is an American crime drama series about a chemistry teacher who becomes a drug kingpin.
+Stranger Things is an American sci-fi horror series about kids in a small town who encounter supernatural forces.
+Money Heist is a Spanish thriller series about a criminal mastermind who plans an elaborate heist on the Royal Mint of Spain.
+Squid Game is a Korean survival thriller series about desperate people competing in deadly children's games for money.
+The Crown is a British historical drama series about the reign of Queen Elizabeth II.
+Game of Thrones is an American fantasy series about noble families fighting for control of the Iron Throne.
+Dark is a German sci-fi thriller series about time travel across four generations in a small German town.
+Peaky Blinders is a British crime drama about the Shelby crime family in post-World War I Birmingham.
+The Witcher is a fantasy series about a monster hunter navigating a world where humans are often more evil than monsters.
+Ozark is an American crime drama about a financial advisor who launders money for a Mexican drug cartel.
+Mindhunter is an American crime thriller series about FBI agents developing criminal profiling techniques in the 1970s.
+Sacred Games is an Indian crime thriller series about a Mumbai police officer uncovering a massive conspiracy.
+Mirzapur is an Indian crime drama series about the violent world of crime and drugs in Uttar Pradesh.
+Scam 1992 is an Indian biographical drama series about stockbroker Harshad Mehta and his securities scandal.
+Panchayat is an Indian comedy drama series about a city-educated government officer posted in a rural village.
+The Family Man is an Indian spy thriller series about an intelligence officer balancing work and family life.
+Farzi is an Indian crime thriller series about an artist who starts counterfeiting currency and gets entangled with police.
+Kota Factory is an Indian drama series about students preparing for IIT entrance exams in Kota.
+TVF Pitchers is an Indian drama series about four friends who quit their jobs to start their own startup.
